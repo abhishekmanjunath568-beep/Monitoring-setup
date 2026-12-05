@@ -60,8 +60,8 @@ pipeline {
     post {
         success {
             echo "✅ Monitoring stack deployed successfully!"
-            echo "Grafana → http://<EC2_PUBLIC_IP>:3000"
-            echo "Prometheus → http://<EC2_PUBLIC_IP>:9090"
+            echo "Grafana → http://16.4.24.164:3000"
+            echo "Prometheus → http://16.4.24.164:9090"
             echo "Node Exporter → http://<EC2_PUBLIC_IP>:9100/metrics"
         }
         failure {
