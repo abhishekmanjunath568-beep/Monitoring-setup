@@ -4,7 +4,7 @@ global:
 scrape_configs:
   - job_name: 'prometheus'
     static_configs:
-      - targets: ['http://16.4.24.164:9090']
+      - targets: ['16.4.24.164:9090']
 
   - job_name: 'node_exporter'
     static_configs:
